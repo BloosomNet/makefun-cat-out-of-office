@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "Out of office: my human is on vacation, so I run the house now. "
-    "Your email has been sat on, judged, and knocked off the counter."
+    "Out of office: my human is on vacation and left me in charge. "
+    "Your email will be sat on, judged, and knocked off the counter; "
+    "replies resume when the treats do."
 )
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
